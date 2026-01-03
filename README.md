@@ -1,14 +1,20 @@
 # Olá, eu sou o Gustavo Ferreira Cordeiro.
 
+![Banner](https://capsule-render.vercel.app/render?type=waving&color=auto&height=200&section=header&text=Gustavo%20Cordeiro&fontSize=70&animation=fadeIn&fontAlignY=35)
+
 Sou um Desenvolvedor focado em **Backend, Big Data e Administração de Dados**. Minha experiência envolve a construção de sistemas escaláveis e a manipulação de grandes volumes de informações, sempre prezando pela integridade e performance em projetos de grande porte.
 
 ---
 
 ### 🚀 O que eu faço
-- 🛠️ Construção de APIs robustas e seguras.
-- 📊 Modelagem de dados e otimização de queries (SQL & NoSQL).
-- 📈 Criação de dashboards e análise de dados para tomada de decisão.
-- 💻 Desenvolvimento de interfaces modernas quando o projeto exige visão Full Stack.
+- 🛠️ **Arquitetura Backend:** APIs robustas com TypeScript e Laravel.
+- 📊 **Engenharia de Dados:** Modelagem SQL/NoSQL e automação com Python.
+- 📈 **Business Intelligence:** Dashboards estratégicos com Power BI.
+
+### 🧠 Workflow & Princípios
+- **Clean Code & SOLID:** Manutenibilidade acima de tudo.
+- **Escalabilidade:** Soluções que crescem sem comprometer o ecossistema.
+- **Performance:** Otimização de queries para grandes massas de dados.
 
 ---
 
