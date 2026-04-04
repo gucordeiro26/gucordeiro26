@@ -1,4 +1,4 @@
-# Olá, eu sou o Gustavo Ferreira Cordeiro.
+# Olá, eu sou o Gustavo Ferreira Cordeiro. 👋
 
 ![Banner](https://capsule-render.vercel.app/render?type=waving&color=auto&height=200&section=header&text=Gustavo%20Cordeiro&fontSize=70&animation=fadeIn&fontAlignY=35)
 
@@ -35,16 +35,17 @@ Sou um Desenvolvedor focado em **Backend, Big Data e Administração de Dados**.
 ---
 
 ### 📊 Estatísticas do GitHub
-<div>
+<p align="left">
   <a href="https://github.com/gucordeiro26">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gucordeiro26&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gucordeiro26&layout=compact&langs_count=7&theme=dracula" />
-</div>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gucordeiro26&show_icons=true&theme=dracula&include_all_commits=true&count_private=true" />
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gucordeiro26&layout=compact&langs_count=7&theme=dracula" />
+  </a>
+</p>
 
 ---
 
 ### 📫 Como me encontrar
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/gustavo-ferreira-cordeiro)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustavo-ferreira-cordeiro)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gucordeiro26@gmail.com)
 
 > "Soluções simples para problemas complexos, sem comprometer a estabilidade do ecossistema."
